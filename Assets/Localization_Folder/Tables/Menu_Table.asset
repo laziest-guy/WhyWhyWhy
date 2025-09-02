@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5be51871efa6c3e4eae1703925c8f5ac, type: 3}
+  m_Name: Menu_Table
+  m_EditorClassIdentifier: 
+  m_SharedTableData: {fileID: 11400000, guid: a371f34053ecb4ee290038c3bfc67316, type: 2}
+  m_Tables:
+  - {fileID: 11400000, guid: 24a505fa161c0458ebb0b189fc9e7d23, type: 2}
+  - {fileID: 11400000, guid: 50766b6c5eba747ecb18430cf3bd1be2, type: 2}
+  - {fileID: 11400000, guid: 22d3a630c0481451baf4df414d34cd37, type: 2}
+  m_Extensions: []
+  m_Group: String Table
+  references:
+    version: 2
+    RefIds: []
